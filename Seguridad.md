@@ -21,7 +21,7 @@ Todo acceso a archivos pasa por la API y su política de rutas. La SPA no abre r
 
 ## Nada se ejecuta sin confirmación
 
-Apply, rollback, undo y el commit de una prueba requieren una **segunda acción explícita** con resumen previo. El preview y el plan de ejecución son de sólo lectura; la definición de objetos (comparar contra la BD) tampoco ejecuta el script ni toca el journal.
+Aplicar, revertir, deshacer y confirmar una prueba requieren una **segunda acción explícita** con resumen previo. La vista previa y el plan de ejecución son de sólo lectura; la definición de objetos (comparar contra la BD) tampoco ejecuta el script ni toca el journal.
 
 ## Journal e idempotencia
 

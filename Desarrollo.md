@@ -84,6 +84,6 @@ cd src/RewindDB.Web && npm run generate:api
 ## Convenciones que importan
 
 - **Seguridad ante todo**: ningún secreto en el repo, en el navegador ni en disco (ver [[Seguridad]]); la auditoría de CI lo vigila.
-- **Nada ejecuta sin confirmación**: cualquier escritura nueva (apply, guardar, materializar) pasa por confirmación explícita y por las raíces permitidas.
-- **Reversibilidad visible**: trial con TTL, journal, undo y rollback autogenerado son parte del producto, no extras.
+- **Nada ejecuta sin confirmación**: cualquier escritura nueva (aplicar, guardar, materializar) pasa por confirmación explícita y por las raíces permitidas.
+- **Reversibilidad visible**: prueba con vencimiento, journal, deshacer y reversión autogenerada son parte del producto, no extras.
 - **Layout persistido**: lo que el usuario acomoda queda como estaba (`rewinddb.layout.v2`); un panel oculto no pierde su lugar.

@@ -8,7 +8,7 @@
 
 **Uso**
 - [[Guía de la GUI]]
-- [[CLI]]
+- [[Línea de comandos]]
 - [[Conexiones, perfiles y proyectos]]
 - [[Orígenes remotos]]
 - [[Sugerencias con IA]]

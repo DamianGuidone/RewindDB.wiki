@@ -1,6 +1,6 @@
 # RewindDB — Wiki
 
-**Aplicá. Probá. Deshacé.** Scripts SQL multi-motor con rollback, preview de impacto y trazabilidad de origen, desde una CLI, una API y una GUI tipo IDE.
+**Aplicá. Probá. Deshacé.** Scripts SQL multi-motor con reversión, vista previa de impacto y trazabilidad de origen, desde una CLI, una API y una GUI tipo IDE.
 
 RewindDB aplica un conjunto ordenado de scripts `.sql` a una base de datos y guarda, por cada uno, su rollback: si algo sale mal —o simplemente cambiás de idea— podés tirar todo atrás con una sola orden. No compite con Flyway, DbUp ni Liquibase: es el circuito de prueba-y-vuelta pensado para cambios que todavía se están validando, incluso sin saber programar (por ejemplo, un QA que quiere probar un conjunto de cambios).
 
@@ -8,18 +8,18 @@ RewindDB aplica un conjunto ordenado de scripts `.sql` a una base de datos y gua
 
 - [[Primeros pasos]] — tu primera prueba en 2 minutos, sin servidor.
 - [[Instalación]] — requisitos, CLI como `dotnet tool`, correr API + GUI desde el código, PWA instalable.
-- [[Conceptos]] — el circuito completo: plan → preview → prueba → aplicar → deshacer.
+- [[Conceptos]] — el circuito completo: plan → vista previa → prueba → aplicar → deshacer.
 - [[Guía de la GUI]] — paneles, panel **Trabajo**, editor, consola de pruebas y layout acomodable.
-- [[CLI]] — referencia completa de comandos `rewind`.
+- [[Línea de comandos]] — referencia completa de comandos `rewind`.
 
 ## Todo el contenido
 
 | Página | Qué cubre |
 | --- | --- |
 | [[Primeros pasos]] | Primera prueba con SQLite en memoria en minutos. |
-| [[Conceptos]] | Scripts y rollbacks (`*_VOLVER.sql`), journal, trials, undo, selección y orden. |
+| [[Conceptos]] | Scripts y sus reversiones (`*_VOLVER.sql`), journal, pruebas reversibles, deshacer, selección y orden. |
 | [[Guía de la GUI]] | Ventana principal, panel Trabajo, Conexión y su diálogo, editor, ejecución, historial, temas y atajos. |
-| [[CLI]] | Todos los comandos, opciones comunes y ejemplos. |
+| [[Línea de comandos]] | Todos los comandos, opciones comunes y ejemplos. |
 | [[API y Swagger]] | Los 35 endpoints documentados en `/swagger`, con ejemplos y errores. |
 | [[Conexiones, perfiles y proyectos]] | Elegir conexión, gestionar perfiles/proyectos, pruebas rápidas, sin contraseñas. |
 | [[Orígenes remotos]] | GitHub, Azure DevOps, GitLab y Git local: traer cambios y materializarlos. |

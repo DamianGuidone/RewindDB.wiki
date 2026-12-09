@@ -2,7 +2,7 @@
 
 La API es el corazón del sistema: la GUI, la PWA y cualquier cliente hablan HTTP con ella. Sirve la SPA en `http://localhost:5036/` y expone:
 
-- **Swagger UI**: `http://localhost:5036/swagger` — interactiva, con *Try it out*.
+- **Swagger UI**: `http://localhost:5036/swagger` — interactiva, con botón de prueba.
 - **OpenAPI 3.1**: `http://localhost:5036/openapi/v1.json` — documento completo y versionado (`v1`).
 
 ## Cómo viene documentada (UC-51)
@@ -12,7 +12,7 @@ Las **35 operaciones** están presentadas para leerse sin mirar el código:
 - **Descripción completa** de cada endpoint: qué hace, sus efectos secundarios (journal, transacción de prueba, escritura en disco) y notas de seguridad.
 - **Errores tipados**: `400` (ProblemDetails) donde el handler valida, y `404` donde busca algo que puede no existir (trials vencidos, archivos, carpetas).
 - **Parámetros de ruta/query descritos** (`id`, `folder`, `path`, `service`, `name`).
-- **Ejemplos de request** en los 19 POST/PUT con body (JSON realista y seguro: SQLite `:memory:`, carpetas de ejemplo), listos para *Try it out*.
+- **Ejemplos de request** en los 19 POST/PUT con body (JSON realista y seguro: SQLite `:memory:`, carpetas de ejemplo), listos para el botón de prueba.
 - **DTOs descritos** por tipo y propiedad, **tags con su texto** (Meta, Catalog, Plans, Execution, Impact, AI, Trials, Sources, Scripts) y la **licencia MIT** en el `info`.
 
 ## Grupos de endpoints

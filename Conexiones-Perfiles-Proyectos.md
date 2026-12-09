@@ -32,4 +32,4 @@ Los botones **SQLite en memoria** y **DuckDB en memoria** configuran `:memory:` 
 
 ## Por CLI
 
-Los perfiles también se consultan con `rewind profiles`. La conexión de cada corrida se pasa por flags (`--provider`, `--server`, `--database`, `--user`, timeouts): ver [[CLI]].
+Los perfiles también se consultan con `rewind profiles`. La conexión de cada corrida se pasa por flags (`--provider`, `--server`, `--database`, `--user`, timeouts): ver [[Línea de comandos]].

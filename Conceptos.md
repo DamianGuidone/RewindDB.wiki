@@ -1,6 +1,6 @@
 # Conceptos
 
-El circuito de RewindDB en una página: **plan → preview → prueba → aplicar → (si hace falta) deshacer**.
+El circuito de RewindDB en una página: **plan → vista previa → prueba → aplicar → (si hace falta) deshacer**.
 
 ## Scripts y rollbacks
 
@@ -27,11 +27,11 @@ El plan es la secuencia que vas a ejecutar **tal cual**: qué archivos entran (c
 
 Si falta un rollback, **Generar** lo crea desde la definición vigente en la base —sin IA—: individual por fila o en lote con *Generar rollbacks faltantes (n)*. El resultado es un **borrador**: se revisa en la vista **Rollback** del editor (con diff contra el original y contra la base) y recién se guarda en disco con *Guardar generados (n)*.
 
-## Preview (impacto)
+## Vista previa (impacto)
 
 **Analizar impacto** estima, sentencia por sentencia, qué va a pasar (categoría, reversibilidad, filas estimadas, avisos) **sin escribir nada** en la base. Es el paso de lectura antes de aplicar.
 
-## Prueba (trial)
+## Prueba (transacción reversible)
 
 La consola de pruebas ejecuta SQL dentro de una **transacción reversible**:
 
@@ -46,7 +46,7 @@ La consola de pruebas ejecuta SQL dentro de una **transacción reversible**:
 **Aplicar plan…** ejecuta la secuencia elegida (commit por script o transacción única, corte ante el primer error, rollback de lo ya aplicado si algo falla) y registra cada script en el journal del servidor (`rewinddb_journal`).
 
 - **Idempotencia:** volver a ejecutar el mismo plan **omite** los scripts ya aplicados. Para reaplicar, primero `undo`.
-- Todo apply/rollback/undo/commit pide **confirmación explícita** antes de tocar la base.
+- Toda aplicación, reversión, deshacer y confirmación de prueba pide **confirmación explícita** antes de tocar la base.
 
 ## Cómo volver atrás
 
@@ -57,7 +57,7 @@ La consola de pruebas ejecuta SQL dentro de una **transacción reversible**:
 | Un script aplicado hay que deshacerlo | `undo` / *Deshacer…* (ejecuta su rollback y limpia su entrada del journal) |
 | Todo el conjunto aplicado | *Ejecutar rollback…* / `rewind rollback` (inverso a la secuencia) |
 | Un script sin rollback | Generarlo desde la BD antes de aplicar (columna Rollback del panel Trabajo) |
-| La corrida falló a la mitad | Con *rollback de lo ya aplicado* activado, el propio apply revierte lo ejecutado; el journal conserva el estado real |
+| La corrida falló a la mitad | Con *rollback de lo ya aplicado* activado, la propia aplicación revierte lo ejecutado; el journal conserva el estado real |
 
 ## Origen (trazabilidad)
 
@@ -65,4 +65,4 @@ Cada script conserva de dónde vino: carpeta local u origen remoto (`github-bran
 
 ## Selección y orden son del usuario
 
-Ni el servidor ni el motor deciden qué entra: la selección marcada y el orden arrastrado viajan en cada pedido (`selectedPaths`) y los respetan plan, preview, prueba, apply, rollback y undo por igual.
+Ni el servidor ni el motor deciden qué entra: la selección marcada y el orden arrastrado viajan en cada pedido (`selectedPaths`) y los respetan plan, vista previa, prueba, aplicación, reversión y deshacer por igual.

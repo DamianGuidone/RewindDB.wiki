@@ -7,7 +7,7 @@
 | `Ruta fuera de raíces permitidas` | Configurá `RewindDB__AllowedRoots__0` (o la carpeta `__n`) o usá una carpeta dentro de las raíces mostradas en *Archivos locales*. |
 | *Usar selección* deshabilitado | Esperar a que termine el listado y marcar al menos un script. |
 | *Cargar archivos* deshabilitado | Falta la carpeta de scripts: elegila en *Archivos locales* o cargá un proyecto guardado (diálogo *Gestionar conexiones…*). |
-| El editor muestra el archivo original tras editar | Guardar con `Ctrl+S` antes de aplicar (el apply ejecuta el archivo en disco). |
+| El editor muestra el archivo original tras editar | Guardar con `Ctrl+S` antes de aplicar (la aplicación ejecuta el archivo en disco). |
 | La prueba desaparece | Expiró por inactividad (TTL) y el servidor la revirtió: volver a probar. Refrescá con una corrida nueva en vez de reintentar la vieja (recibirás 404 «prueba no encontrada»). |
 | Idioma/tema no cambia | La preferencia se guarda en `localStorage` del navegador; si el navegador bloquea el almacenamiento (modo privado), vuelve al defecto al recargar. |
 | Monaco no resalta SQL del motor | Elegir un motor válido en *Conexión* (el resaltado usa las palabras clave del motor activo). |
@@ -23,7 +23,7 @@
 | Un script no se puede deshacer | No tiene `*_VOLVER.sql`: generálo desde la BD en el panel **Trabajo** (columna Rollback → *Generar*), revisalo y guardá el borrador antes de aplicar. |
 | El plan «omite» scripts al reaplicar | Están en el `rewinddb_journal`: ya fueron aplicados. Para reaplicar, primero `undo` de ese script. |
 | `404` al deshacer | La clave del journal no coincide con ningún script de la carpeta: revisá la ruta relativa exacta del panel Trabajo. |
-| Preview/apply contra otra base | Revisá el resumen *motor · base* de la barra de estado y el perfil activo en *Conexión* antes de confirmar. |
+| Vista previa/aplicación contra otra base | Revisá el resumen *motor · base* de la barra de estado y el perfil activo en *Conexión* antes de confirmar. |
 
 ## API y CLI
 

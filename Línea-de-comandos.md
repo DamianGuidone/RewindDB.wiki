@@ -1,4 +1,4 @@
-# CLI (`rewind`)
+# Línea de comandos (`rewind`)
 
 La misma herramienta sin GUI. Instalación en [[Instalación]]; circuito completo en [[Conceptos]].
 
