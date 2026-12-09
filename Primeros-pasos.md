@@ -38,5 +38,5 @@ Abrí `http://localhost:5036/`. La ventana principal ya te explica el circuito: 
 ## Siguiente
 
 - El circuito completo, explicado: [[Conceptos]].
-- Conectar a tu base real: [[Conexiones, perfiles y proyectos]].
+- Conectar a tu base real: [[Conexiones Perfiles Proyectos]].
 - Todo lo que la ventana puede hacer: [[Guía de la GUI]].

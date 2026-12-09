@@ -21,7 +21,7 @@ RewindDB aplica un conjunto ordenado de scripts `.sql` a una base de datos y gua
 | [[Guía de la GUI]] | Ventana principal, panel Trabajo, Conexión y su diálogo, editor, ejecución, historial, temas y atajos. |
 | [[Línea de comandos]] | Todos los comandos, opciones comunes y ejemplos. |
 | [[API y Swagger]] | Los 35 endpoints documentados en `/swagger`, con ejemplos y errores. |
-| [[Conexiones, perfiles y proyectos]] | Elegir conexión, gestionar perfiles/proyectos, pruebas rápidas, sin contraseñas. |
+| [[Conexiones Perfiles Proyectos]] | Elegir conexión, gestionar perfiles/proyectos, pruebas rápidas, sin contraseñas. |
 | [[Orígenes remotos]] | GitHub, Azure DevOps, GitLab y Git local: traer cambios y materializarlos. |
 | [[Sugerencias con IA]] | Sugerencia de rollback con Ollama/Gemini: siempre borrador, nunca automática. |
 | [[Seguridad]] | Raíces permitidas, secretos por entorno, confirmaciones, journal e idempotencia. |

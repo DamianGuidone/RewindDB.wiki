@@ -9,7 +9,7 @@
 **Uso**
 - [[Guía de la GUI]]
 - [[Línea de comandos]]
-- [[Conexiones, perfiles y proyectos]]
+- [[Conexiones Perfiles Proyectos]]
 - [[Orígenes remotos]]
 - [[Sugerencias con IA]]
 

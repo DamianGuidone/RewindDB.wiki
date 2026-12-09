@@ -28,7 +28,7 @@ La GUI es un shell tipo escritorio **totalmente acomodable** (docking estilo Vis
 
 El panel **Conexión** muestra sólo la conexión activa: selector de **perfil guardado**, selector de **proyecto**, el resumen (motor · servidor/base) y las pruebas rápidas **SQLite/DuckDB en memoria**.
 
-Todo lo demás vive en el diálogo **Gestionar conexiones…** (menú/panel → *Gestionar conexiones y perfiles*): formulario del motor con *Probar conexión*, guardar perfiles, lista de perfiles (Usar/Eliminar) y proyectos (crear con perfil y carpetas, Usar/Eliminar). Se cierra con `Esc`, la × o el fondo. Ver [[Conexiones, perfiles y proyectos]].
+Todo lo demás vive en el diálogo **Gestionar conexiones…** (menú/panel → *Gestionar conexiones y perfiles*): formulario del motor con *Probar conexión*, guardar perfiles, lista de perfiles (Usar/Eliminar) y proyectos (crear con perfil y carpetas, Usar/Eliminar). Se cierra con `Esc`, la × o el fondo. Ver [[Conexiones Perfiles Proyectos]].
 
 ![Diálogo Gestionar conexiones y perfiles](https://raw.githubusercontent.com/DamianGuidone/RewindDB/main/docs/manual/manual-connections.png)
 
